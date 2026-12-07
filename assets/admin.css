@@ -1,0 +1,71 @@
+.typewright .typewright-intro {
+	max-width: 780px;
+	color: #50575e;
+}
+
+.typewright h2 {
+	margin-top: 28px;
+}
+
+.typewright-table {
+	margin-top: 8px;
+}
+
+.typewright-table td {
+	vertical-align: middle;
+}
+
+.typewright-muted {
+	color: #787c82;
+	font-size: 12px;
+}
+
+.typewright-actions {
+	white-space: nowrap;
+}
+
+.typewright-inline {
+	display: inline;
+	margin-left: 4px;
+}
+
+.typewright-danger {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.typewright-check {
+	display: block;
+	margin: 2px 0;
+}
+
+.typewright-empty {
+	padding: 12px 16px;
+	background: #fff;
+	border: 1px dashed #c3c4c7;
+	max-width: 780px;
+	color: #50575e;
+}
+
+.typewright-warning {
+	max-width: 780px;
+	padding: 2px 14px;
+	border-left: 4px solid #dba617;
+	background: #fcf9e8;
+}
+
+.typewright-export-actions {
+	margin: 18px 0 10px;
+}
+
+.typewright-code {
+	max-width: 980px;
+	max-height: 520px;
+	overflow: auto;
+	padding: 16px;
+	background: #1d2327;
+	color: #f0f0f1;
+	border-radius: 4px;
+	font-size: 12px;
+	line-height: 1.6;
+}
